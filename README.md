@@ -92,7 +92,7 @@ A focused selection of languages, frameworks, and tools I use in development and
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/tech-stack-dark.svg">
-  <img src="./assets/banners/tech-stack-light.svg" alt="Technology stack with authentic brand SVG marks for Rust, TypeScript, Python, React, Tauri, ChatGPT, Codex, Claude, VS Code, Git, GitHub, SQLite, and Figma" width="960">
+  <img src="./assets/banners/tech-stack-light.svg" alt="25 technologies and tools in five groups: languages and frameworks, AI and development, infrastructure and cloud, workflow and knowledge, design and creative" width="960">
 </picture>
 
 ## Engineering Journey
@@ -124,4 +124,4 @@ If you're interested in open-source engineering, AI agents, or learning by build
 
 **Email:** [irontom233@gmail.com](mailto:irontom233@gmail.com) · **[GitHub](https://github.com/unraveltao)** · **[X](https://x.com/iron_tom233)** · **[Blog](https://unraveltao.github.io/)**
 
-<!-- Visual sources: devicons/devicon and lobehub/lobe-icons. Banner compositions are original SVG layouts. -->
+<!-- Visual sources: devicons/devicon, lobehub/lobe-icons, and simple-icons/simple-icons. Banner compositions are original SVG layouts. -->
