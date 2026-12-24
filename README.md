@@ -20,15 +20,9 @@ Independent developer · Open-source builder · Lifelong learner
 
 ## About Me
 
-I'm an independent developer and a computer science learner who enjoys understanding how software works, from the foundations of programming languages to the design of practical tools.
+I'm an independent developer and computer science learner exploring how software works, from programming language foundations to practical tools.
 
-I learn by building: reading source code, experimenting with architectures, documenting what I discover, and turning repeated workflows into reusable tools. My current work connects **desktop applications**, **AI agents**, **software engineering**, and **open-source knowledge sharing**.
-
-I care about maintainable systems, clear boundaries, and results that can be tested rather than merely demonstrated. This profile is a living record of what I'm building and learning.
-
-<p align="center">
-  <img src="./assets/banners/ai-companions.jpg" alt="AI companions: Gemini, Claude, Kimi, GPT, Qwen, GLM, DeepSeek, Grok, MiniMax, and Doubao Seed" width="960">
-</p>
+I learn by building: reading source code, experimenting with architectures, and turning ideas into reusable tools. My work spans **desktop applications**, **AI agents**, **software engineering**, and **open-source knowledge sharing**, with a focus on maintainable and testable systems.
 
 ## Personal Blog
 
@@ -88,7 +82,7 @@ Organizing computer science knowledge into a navigable collection of notes and c
 
 ## Tech Stack & Tools
 
-A focused selection of languages, frameworks, and tools I use in development and learning. Logos are embedded from established open-source icon libraries; the artwork is not recreated from text placeholders.
+Languages, frameworks, and tools I use in development and learning.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/tech-stack-dark.svg">
@@ -97,26 +91,12 @@ A focused selection of languages, frameworks, and tools I use in development and
 
 ## Engineering Journey
 
-I approach projects as a cycle of **explore → build → test → document → improve**. Along the way, I'm learning how to move from a working prototype to software that other people can understand, verify, and use.
-
-### What I'm Exploring
+I approach projects as a cycle of **explore → build → test → document → improve**.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/explorations-dark.svg">
   <img src="./assets/banners/explorations-light.svg" alt="Four exploration areas: AI agents, software engineering, systems programming, and open-source learning" width="960">
 </picture>
-
-These topics reinforce each other: agent reliability benefits from sound software architecture; systems programming clarifies performance and safety trade-offs; source reading and documentation help turn experiments into durable knowledge.
-
-### Development Milestones
-
-Selected public outcomes, with dates stated only where they can be verified.
-
-![Engineering milestones for Computer Science Atlas, Unravel Skills, and Lattice](./assets/journey/timeline-light.svg)
-
-**Evidence:** [Computer Science Atlas](https://github.com/unraveltao/Computer-Science-Atlas) · [Unravel Skills](https://github.com/unraveltao/Skills) · [Lattice v0.1.3 release](https://github.com/unraveltao/Lattice/releases/tag/v0.1.3)
-
-The Atlas and Skills milestone dates are not yet verified. Ongoing work and future plans are not labeled as completed releases.
 
 ## Connect
 
